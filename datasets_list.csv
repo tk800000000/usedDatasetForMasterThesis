@@ -1,0 +1,987 @@
+﻿VOYAGEデータセットID,データセット名,分野
+1,[2017 a 2020] Cursos da Pós-Graduação Stricto Sensu no Brasil,publications
+83,GovData Metadatenkatalog,government
+562,DCAT,cross_domain
+1401,Dual Credit Data by District_2013,government
+1627,"NNDSS - Table II. Mumps to Rabies, animal",life_sciences
+1945,Water Quality IMD,government
+2071,Home Page Tiles,cross_domain
+2137,Comment on the Clean Water State Revolving Fund 2017 Rulemaking,government
+2150,eMaryland Marketplace Bids - Fiscal Year 2015,government
+2244,Smoke Management 2018 Rulemaking,government
+2322,DEQ Comments,government
+2569,Workforce Development Catalogue of Funding,government
+2895,OpenNY Press Releases,media
+3104,Essex County Tourist Attractions,government
+3113,New York State Executive Budget Appropriations: 2014-2015,government
+3119,Breeding Bird Atlases,life_sciences
+3312,NNDSS - Table II. Giardiasis to Haemophilus influenza,government
+3376,NNDSS - Table II. Ehrlichiosis/Anaplasmosis,government
+3408,NNDSS - Table II. Spotted Fever Rickettsiosis to Syphilis,government
+3675,Budget - 2016 Budget Recommendations - Appropriations,government
+3735,FOIA Request Log - Compliance,government
+3833,SFEC Form 122 - Transfer of Funds - Filings,government
+3850,Population by 2010 Census Block,government
+3901,Expenditure Lobbyists Registration and Monthly Disclosure Reports (Archived),government
+4077,NYC DOT Pedestrian Plazas,geography
+4442,2015 Median Household Income Female Vets and Non-Vets by Age,government
+4769,April 2018 Election Night Precinct Results,government
+4807,Fleet Equipment Inventory,government
+5048,Crime Incidents,government
+5668,NNDSS - Table II. Cryptosporidiosis to Dengue Hemorrhagic Fever,government
+5682,Recycled Commodities and Waste Streams: Beginning 2008,government
+5778,NNDSS - Table II. Invasive Pneumococcal to Legionellosis,government
+5788,Crossing Guard Intersections Points,geography
+5792,2021 DOE High School Directory,government
+5882,Local Area Unemployment Statistics: Beginning 1976,government
+5919,General Fund Revenue,government
+6067,NYC Parks Events Listing – Event Images,government
+6295,Street Segment and Intersection (CNN) Change Log,geography
+6395,Open Parking and Camera Violations,government
+6402,2018-19 Guidance Counselor Report - Post Secondary Planning,government
+6429,Wireless Service Facility Permits,government
+6784,Medical Marijuana Brand Registry,government
+6787,Pre-2016 Lobbyist Compensation and Expenses by Source,government
+6827,Active Businesses - ALL,geography
+6860,Expenditures by Candidates and Political Committees,government
+7098,Electronic Police Report 2015,government
+7303,DCF Children in Placement:  Annual Point-in-Time Trend By Gender,government
+7463,Western Washington Hydrology Model (WWHM),government
+7705,Comment on Cleaner Air Oregon Regulatory Overhaul Advisory,government
+7827,Comment on Rulemaking: Title V Consumer Price Index 2016,government
+7911,Office of Hearings and Mediation Services (OHMS) Docket Management System: Beginning 2005,government
+7996,"RSBS: Single Family On-Site Inspections, Measure Level, New York State Residential Statewide Baseline Study",government
+8010,Community Development Block Grant Awards (CDBG) FY 2011-2019,government
+8249,Bills Signed by Governor Kitzhaber (2011),government
+8454,OpenNY Reports,government
+8510,WASL Scores by District_2002,government
+8537,Liquor Hearing Decisions,government
+8622,Lobbyist Reportable Business Relationships with State Officials and Employees: Beginning 2012,government
+8665,NY License Center Business Wizard,government
+8899,"NNDSS - Table II. Hepatitis (viral, acute)",government
+8900,NNDSS - Table II. Babesiosis to Coccidioidomycosis,government
+8930,NNDSS - Table II. Varicella to West Nile virus disease,government
+8932,NNDSS - Table II. Salmonellosis to Shigellosis,government
+8933,NNDSS - Table II. Lyme disease to Meningococcal,government
+9744,2016 DOE High School Directory,government
+9841,"DOF: Summary of Neighborhood Sales for Manhattan for Class 1-, 2- and 3-Family homes - 2009",government
+9896,Position Schedule,government
+9955,State's Attorney Felony Cases - Initiation Results by Offense Type and Defendant Age,government
+10051,Procurement - Intent to Award Archive,government
+10187,August 2017 primary ecanvass,government
+10421,2017-2018 November2017 Pct Class Size District MSHS - Open Data Portal,government
+10601,BP Appointments - Brooklyn Public Library (BPL) Board,government
+10732,Historical Agenda Item Dataset (2004 - 2019),government
+10969,Metropolitan Water Reclamation District Inspector General Quarterly Reports,government
+11226,Procurement - Intent to Award,government
+11351,Street Name Signs Work Orders,government
+11425,LAPD Calls for Service 2018,government
+11635,POP for NYCHA Residents - Local Law 163,government
+11832,Montgomery County Council Legislation Bills,government
+12185,"500 Cities: City-level Data (GIS Friendly Format), 2019 release",government
+12266,Synthesis of Environmental Mercury Loads in New York State (1969-2017): Projects,government
+12336,COVID-19 DPH Reports Library,government
+12348,L&I Public Notes For Affidavit,government
+12376,Lobbyist Agents,government
+12411,L&I Affidavit - Apprentice Level Worker Details,government
+12524,olivierberger-org,social_networking
+12545,buerkle-org,social_networking
+12588,crschmidt-net,social_networking
+12598,greggkellogg-net,social_networking
+12613,wojciechpolak-org,social_networking
+12619,trueg-de,social_networking
+12620,snee-com,social_networking
+12639,planetrdf-com,social_networking
+12655,sidar-org,social_networking
+12683,librdf-org,social_networking
+12693,netfort-gr-jp,social_networking
+12739,cyganiak-de,social_networking
+12743,thefigtrees-net,social_networking
+12759,Talis Aspire - University of Portsmouth,publications
+12781,Talis Aspire - Roehampton University,publications
+12787,Talis Aspire - Bournemouth University,publications
+12807,markbaker-ca,social_networking
+12818,ldodds-com,social_networking
+12827,uniprot-citations,publications
+12854,bigasterisk-com,social_networking
+12862,babyponies-com,social_networking
+12866,introvert-net,social_networking
+12870,managemetadata-com,social_networking
+12873,metade-org,social_networking
+12885,billdueber-com,social_networking
+12904,jelenajovanovic-net,social_networking
+12928,webposible-com,social_networking
+12936,marconeumann-org,social_networking
+12956,freerangelibrarian-com,social_networking
+12957,umd-edu,social_networking
+12966,kuruman-org,social_networking
+12984,telecom-sudparis-eu,social_networking
+12989,lehigh-edu,social_networking
+13016,fabianabel-de,social_networking
+13049,realify-com,social_networking
+13066,njh-me,social_networking
+13071,umb-edu,social_networking
+13081,Talis Aspire - Brunel University,publications
+13083,suda-co-uk,social_networking
+13086,uoa-gr,social_networking
+13105,bosatsu-net,social_networking
+13123,johnbreslin-com,social_networking
+13138,tomayac-com,social_networking
+13142,raimond-me-uk,social_networking
+13154,icite-net,social_networking
+13173,mmt-me-uk,social_networking
+13176,robinstewart-com,social_networking
+13187,fgiasson-com,social_networking
+13188,marcuscobden-co-uk,social_networking
+13283,TaxonConcept Knowledge Base,life_sciences
+13347,GeoSpecies Knowledge Base,life_sciences
+13348,World Atlas of Language Structuctures (WALS) Online,linguistics
+13356,EEA Reporting Obligations Database,life_sciences
+13360,IdRef: Sudoc authority data,publications
+13368,GeoNames Semantic Web,geography
+13378,WordNet 2.0 (W3C),linguistics
+13388,DBpedia in French,cross_domain
+13391,Open Library,publications
+13420,UK Legislation,publications
+13461,DBpedia,cross_domain
+13532,French School System,government
+13796,The Living LOD Cloud,cross_domain
+13990,TAXREF-LD: Linked Data French Taxonomic Register,life_sciences
+13997,Persée in RDF,cross_domain
+14023,UniProt UniRef,life_sciences
+14054,data.bnf.fr - Bibliothèque nationale de France,publications
+14073,Japanese Textbook,publications
+14079,associations,cross_domain
+14084,DBpedia,cross_domain
+14162,Realfagstermer,cross_domain
+14195,nomisma,cross_domain
+14292,theses.fr,publications
+14324,GeoSpecies Knowledge Base,cross_domain
+14355,Deutsche Biographie,cross_domain
+14488,Project Gutenberg,publications
+14547,indymedia,media
+14557,Talis Aspire - University College London,publications
+14581,lexinfo,linguistics
+14603,IEEE VIS Source Data,cross_domain
+14604,Talis Aspire - Brunel University,publications
+14657,apache,cross_domain
+14750,Learned Genre Ontology Eng,cross_domain
+14806,The Living LOD Cloud,cross_domain
+14822,National Library of Russia BibCore Dataset,publications
+14844,provenanceweb,cross_domain
+15001,English Heritage Archaeological Sciences Thesaurus,geography
+15002,English Heritage Event Types Thesaurus,cross_domain
+15003,English Heritage Maritime Craft Thesaurus,cross_domain
+15005,English Heritage Evidence Thesaurus,geography
+15006,English Heritage Components Thesaurus,cross_domain
+15007,English Heritage Monument Types Thesaurus,geography
+15008,FISH Archaeological Objects Thesaurus,geography
+15009,RCAHMW Monument Types Thesaurus,geography
+15010,RCAHMW Periods List,cross_domain
+15011,RCAHMS Maritime Craft Thesaurus,cross_domain
+15012,RCAHMS Monument Types Thesaurus,cross_domain
+15013,RCAHMS Archaeological Objects Thesaurus,cross_domain
+15014,Ghent University Academic Bibliography,publications
+15044,SemanticScience Integrated Ontology,cross_domain
+15059,Glottolog,linguistics
+15095,MONDIS,cross_domain
+15156,XKCD,media
+15173,Vending Machines (University of Southampton),geography
+15174,Services (University of Southampton),cross_domain
+15175,University of Southampton Profile Document (University of Southampton),publications
+15187,Buildings and Places (University of Southampton),geography
+15191,Links to DisabledGo Access Information (University of Southampton),geography
+15192,Catering Points of Service (University of Southampton),geography
+15306,JITA Classification System of Library and Information Science,media
+15381,EEA Reporting Obligations Database,life_sciences
+15458,Talis Aspire - Bournemouth University,publications
+15484,Open Data Parkeren: CONTACTPERSOON,geography
+15658,Organogram of Staff Roles & Salaries,government
+15681,Organogram of Staff Roles & Salaries,government
+15729,Organogram of Staff Roles & Salaries,government
+15730,Organogram of Staff Roles & Salaries,government
+15784,Organogram of Staff Roles & Salaries,government
+15803,Organogram and staff pay data for Department for Education,government
+16224,Dati Aziende Lombarde per l'Edilizia Residenziale (ALER) di Regione Lombardia - Anno 2018-2019,government
+16246,Dati Comunità montane di Regione Lombardia - Anno 2018-2019,government
+16297,Statistiche mensili opendata,government
+16367,Amministratori ﻿Enti di Diritto Privato Controllati da Regione Lombardia - Anno 2019-2020 - FONDAZIONI All. A2 l.r.n.30 2006,government
+16446,Amministratori Comprensori Alpini di Caccia (CAC) di Regione Lombardia - Anno 2018-2019,government
+16484,COMUNITÀ MONTANE LOMBARDE,government
+16517,Comune Bigarello - Monitoraggio procedimenti - Monitoraggio dei tempi dei procedimenti,government
+16552,Dati Fondazioni e Altri enti di diritto privato  - Anno 2019-2020,government
+16610,"Amministratori enti pubblici istituiti, vigilati e finanziati da Regione Lombardia - Autorità di Bacino Anno 2016",government
+16710,comune desio - Persone Giuridiche,government
+16817,"Elenco enti pubblici istituiti, vigilati e finanziati da Regione Lombardia (ex. Art. 22 d.lgs.33/2013)",government
+16824,Amministratori Collegi regionali maestri di sci e delle guide alpine di Regione Lombardia - Anno 2018-2019,government
+16880,Elenco ﻿Associazione Irrigazione Est Sesia - Anno 2019-2020,government
+17040,PoliS - Lombardia - Titolari di Incarichi Politici di amministrazione di direzione o di governo - Anno 2020,government
+17358,Elenco dataset pubblicati,government
+17480,PoliS - Lombardia Comitato Tecnico Scientifico Anno 2020,government
+17735,Particelle agricole Provincia di Como (dati generali),government
+17808,PoliS - Lombardia - Collegio Revisori,government
+17813,CM VALLE SABBIA provvedimenti dei dirigenti,government
+17833,comune martignana - Persone Giuridiche,government
+17835,Dati enti di diritto privato in controllo di Regione Lombardia (ex art. 22 d.lgs. 33/2013),government
+17842,ARIFL - Nominativi e Compensi NVP,government
+17905,Impianti sportivi - Comune di Pezzaze,government
+17912,Dati Aziende di Servizi alla Persona (ASP) di Regione Lombardia - Anno 2018-2019,government
+17951,PROVINCIA MONZA BRIANZA Strutture ricettive,government
+17963,#10 Parcheggi - Comune di Berlingo,government
+18124,Amministratori Comunità montane di Regione Lombardia - Anno 2018-2019,government
+18197,comune calcio - Condizioni Lavorative,government
+18210,Comune Rivarolo del Re ed Uniti - Enti Controllati Società Partecipate,government
+19101,Dry Marina e Marina Resort,government
+19403,Dati società partecipate direttamente da Regione Lombardia  (ex. Art. 22 d.lgs. 33/2013),government
+19433,Elenco Aziende di Servizi alla Persona (ASP) di Regione Lombardia - Anno 2019-2020,government
+19454,Dati Aziende Lombarde per l'Edilizia Residenziale (ALER) di Regione Lombardia - Anno 2019-2020,government
+19518,Amministratori Enti Parco di Regione Lombardia - Anno 2018-2019,government
+19815,Microsite - Hero - Comune di Monza,government
+19820,Amministratori ﻿Enti di Diritto Privato Controllati da Regione Lombardia - Anno 2018-2019 - FONDAZIONI All. A2 l.r.n.30 2006,government
+19860,Elenco Enti Sanitari di Regione Lombardia - Anno 2019-2020,government
+19994,Microsite - Datasets - Comune di Monza,government
+20102,COMUNE MONZA Lavori somma urgenza,government
+20212,Dati ﻿Autorità di bacino di Regione Lombardia - Anno 2018-2019,government
+20284,"Amministratori enti pubblici istituiti, vigilati e finanziati da Regione Lombardia - Enti sanitari Anno 2016",government
+20322,"Elenco enti pubblici istituiti, vigilati e finanziati da Regione Lombardia – Enti sanitari (ex. Art. 22 d.lgs. 33/2013)",government
+20420,PoliS – Lombardia-Procedimenti ad istanza di parte Anno 2020,government
+20436,Elenco Collegi regionali maestri di sci e delle guide alpine di Regione Lombardia - Anno 2018-2019,government
+20496,Utilizzo dei dataset,government
+20510,Amministratori Comprensori Alpini di Caccia (CAC) di Regione Lombardia - Anno 2019-2020,government
+20590,Elenco Aziende Lombarde per l'Edilizia Residenziale (ALER) di Regione Lombardia - Anno 2019-2020,government
+21272,"Consulenti e collaboratori di Regione Campania, anno 2015",government
+21304,Associazioni di Volontariato di Protezione Civile,government
+21536,INSPIRE glossary,cross_domain
+21537,INSPIRE code list register,cross_domain
+21538,INSPIRE theme register,cross_domain
+21539,INSPIRE feature concept dictionary,cross_domain
+21540,INSPIRE enumeration register,cross_domain
+21544,INSPIRE layer register,cross_domain
+22323,COVID-19 DPH Reports Library,government
+23791,BPS Energy Consumption,government
+23898,Bronx 2010 Census - Poverty Statistics Per Race,government
+24593,GRU Customer LP Gas Consumption,government
+24976,FCC Pending Information Collections under the Paperwork Reduction Act,government
+25056,LLC Affidavits,government
+25598,Capital Improvements Sales Tax Expenditures FY 2008-2018,government
+26838,trash-containers-SLA,government
+26928,"RDA- FY19 Proposed, Performance Metrics Obj 1.1",government
+26983,120- Obj 2.2 Number of Alcoholic Beverage Violations Issued  (FY19 Proposed),government
+27323,Air Quality Monitoring Data,government
+27331,Florey Air Quality Station,government
+27333,Monash Air Quality Station,government
+27334,Civic Air Quality Station,government
+27346,Air Quality Index (Hourly),government
+27349,Air Quality Monitoring Live Data (Table),government
+27359,Air Quality Dataset,government
+28222,"Current Employee Names, Salaries, and Position Titles",government
+28298,"Current Employee Names, Salaries, and Position Titles - Full-time",government
+28345,Chicago Park District - Event Permits,government
+28455,Employee Overtime and Supplemental Earnings 2013,government
+28766,2014 Budgeted Recommendations - Total Recommended Salaries by Department,government
+28993,COVID-19 Daily Vaccinations - Chicago Residents - Doses by Day Administered,government
+29137,Performance Metrics - Transportation - Street Lights On Days,government
+29165,TIF Balance Sheets - Chicago/Central Park,government
+29266,TIF Balance Sheets - 71st/Stony Island,government
+29310,TIF Balance Sheets - Clark/Montrose,government
+29359,TIF Balance Sheets - Northwest Industrial Corridor,government
+29488,Daily Chicago COVID-19 Tests,government
+29632,Custom Meat Processors,government
+30119,Forest Carbon Net Sequestration Emissions  MMTCO2 E  In Colorado  1990 To 2010,life_sciences
+30329,Datasets Published,cross_domain
+30391,Food Stores in Denver Map,geography
+30454,Newly Submitted SWSPs,government
+30853,Marriage Bonds 1763-1864; Marriage Registrations 1864-1943,government
+30874,Department of Community Services Offices by Location,government
+30913,Schools with French Programs,government
+30949,Agricultural Land Protection,government
+30967,Register of Private Career Colleges,government
+31009,Nova Scotia Works Employment Services Centre Locations,geography
+31209,Youth Outreach,government
+31376,[ARCHIVED] NHS Housing Dwelling Characteristics,government
+31497,Early Years Centres (EYC) Contact Information,government
+31520,"Mean Annual Accident Fatality Rate per 100,000 Population by Age Group and Sex (Filter by Years Averaged)",government
+31572,Group A Streptococcal Disease Invasive,government
+32191,"Number of Voters per Location per Day, line",government
+32422,calls with word child,government
+32573,Home Page Stories,government
+32615,Rotating Image Banner,government
+32778,Active Police Call DeskView,government
+32974,Police_Person_2019,government
+38648,City of Cincinnati Employees w/ Salaries,government
+38677,"Archived Construction, Supplies and Services Contracts (2013-2015)",government
+39310,Published Assets Data,cross_domain
+39429,Vendor Payments,government
+39529,Library In-House Visits,government
+39660,"Tax Revenues Year, Month by Posting Period",government
+39702,Business Services – Alarm Permit Processing,government
+39728,Street Striping - Public,government
+39771,Site Address Map,geography
+39843,Monthly Homeless Contacts by Police: Operation Off-the-Streets,government
+40095,Act 100 - Future Economic Vitality Project List from STIP (FFY 21 and FFY22),government
+41755,ENERGY STAR Most Efficient Ventilating Fans,government
+42648,Anne Arundel County Real Property Assessments: Hidden Property Owner Names,government
+42789,Frederick County Real Property Assessments: Hidden Property Owner Names,government
+43009,"Poverty Rate With Margin Of Error, 2010-2018",government
+43063,Dorchester County Real Property Assessments: Hidden Property Owner Names,government
+43088,Population Estimates 2010-2019,government
+43186,eMaryland Marketplace Bids - Fiscal Year 2013,government
+43360,Mont County - Test PM,government
+43452,featured_stories-3,cross_domain
+43456,category_tiles-3,cross_domain
+43478,Bills Signed By Governor Brown 2015,government
+43570,Education Service District (ESD) - Reports and Plans - Dataset,government
+43649,Oregon Section 18 exemptions,government
+43651,Measure-Signed-Relating,government
+43679,April New Business Licenses,government
+43749,OR Trademark View,government
+43783,SoS Meeting Calendar,government
+43799,Oregon Nonprofits.July 2015,government
+43808,Marine Board Public Meetings,government
+43980,DOGAMI Public Meetings Calendar,government
+44056,LFP Trademark Registrations,government
+44083,Dentistry View,government
+44097,Energy Facility Siting Council,government
+44098,Farm Products Master List,government
+44099,Oregon Transportation Commission,government
+44100,Dentistry,government
+44104,Update Clean Fuels Program Rules,government
+44107,sdfds,government
+44133,SOS New Business Marion County,government
+44176,"Public Meetings in Baker County, Oregon",government
+44217,DOGAMI Public Meetings List,government
+44356,"Public Meetings in Wallowa County, Oregon",government
+44367,Public Defense Services Commission,government
+44477,Canby October 2012 New Business List,government
+44516,State Rehabilitation Council,government
+44529,Asian and Pacific Islander Affairs (OCAPIA) Public Meeting List,government
+44565,updateCFP,government
+44571,CESD Board Meetings,government
+44607,Ro.Bo,government
+44677,2016 Central Line-Associated Bloodstream Infections (CLABSI) Table (Original Baseline),government
+44681,PTAC,government
+44689,TVCPI,government
+44754,7/1/19 - 6/30/21 Secretary of State Payroll (Preliminary- Updated 12/23/2020),government
+44934,Cirsium arvense - Canada thisle,government
+44980,Active Businesses - ALL,government
+45166,Title V Calendar set,government
+45177,EPAB View,government
+45198,20200820_state lands public meetings,government
+45208,Registered businesses Union Oregon May 2016,government
+45247,STIP SAFETY/ARTS,government
+45270,dentistry,government
+45285,Oregon Secretary of State Payroll - 7/1/17—6/30/19 (Prelim-Updated 3/1/18),government
+45310,Advocacy Commissions Public Meetings,government
+45641,Human Resources - Exempt Positions,government
+45678,Inspector General - Public Statements,government
+45726,Board of Ethics - Advisory Opinions,government
+45730,Procurement - Bid Tabulations Archive,government
+45762,Cook County Budget 1993-2011,government
+46027,"Facilities Management - Fire Panel Report, by Location, with Detail - July 2011",government
+46057,"Initiation [Archived from February 13, 2018]",government
+46167,State's Attorney Felony Cases - Initiation Results by Offense Type and Defendant Gender,government
+46247,Missouri Weekly Report of Initial Unemployment Claims,government
+46427,CCP Coverage,government
+46736,MTA.bikewaynetwork,government
+46779,SFEC Form 3410A - Registration Report for Permit Consultants,government
+46899,SFEC Form 3610b - City Officer Behested Payment - Filings,government
+47022,SFEC Form 126f2 - Notification of Submission of Proposal,government
+47160,Campaign Finance - List of Candidates Running for Office in November 2014 who have Accepted the Voluntary Expenditure Ceiling,government
+47225,Bikeway Network Point Features,government
+47283,Beach Water Quality Monitoring,government
+47392,Bay Area Bikeshare Stations,government
+47427,am_cgj,government
+47491,"SFEC Form 113 - Important Notice for Initiative, Recall and Referendum Petitions - Filings",government
+47515,Bid List Updated,government
+47613,Fiscal Year 2014 Budget,government
+47728,Police Community Event Data,government
+47777,posted by PIO,government
+47830,PIO published view,government
+48260,Libraries Physical Material Usage Counts,government
+48735,Adopted Ordinances,government
+48736,Audits,government
+48737,Resolutions,government
+48766,Presidential Election Results And Turnout 1936-2016,government
+49439,Lobbyist Compensation and Expenses by Source,government
+49470,Imaged Documents and Reports,government
+49580,Financial Affairs Disclosures,government
+49596,Contributions to Candidates,government
+49796,L&I Public Notes For Affidavit,government
+50066,WA,government
+50434,Opengov Lobbyist Registrations,government
+50650,Ecology Public datasets by visits,government
+51184,School WASL Scores by Subgroup_2003,government
+51389,State WASL Scores by Subgroup_2006,government
+51529,AYP Data by District - participation-other indicator_2016,government
+51549,CTE Demographic Data by District_2014,government
+52161,Hospitals in New Brunswick Operated by Vitalité Health Network / Hôpitaux au Nouveau-Brunswick opérés par le réseau de santé Vitalité,government
+52187,"Highest Level of Schooling Completed By Sex, Population Aged 15 Years and Over, N.B. 2016 / Plus haut niveau de scolarité atteint selon le sexe, population âgée de 15 ans et plus, N.-B 2016",government
+52624,Revenue Budget,government
+52842,Expenditure Budget,government
+53140,SMC Test MCK,government
+53430,Percent Very Safe / Safe by Gender,government
+53460,Coastside Population by Town,government
+56598,Code Complaints and Violations,government
+56629,Library Collection Inventory,government
+56858,Issued Building Permits,government
+64300,Daly City Per Capita Waste Disposal Rates,government
+64525,Redwood City Peninsula Clean Energy Eco100 Opt-ups 2,government
+64586,Gasoline Vehicle Registrations by Zip Code - Redwood City,government
+64665,Water Rates Survey Data 2019,government
+65277,Dataset Inventory - Public,government
+65364,Licensed On-Site Wastewater Treatment and Disposal System Licensees,government
+65846,Public Meeting - Minutes,government
+65955,Orthographic Photography Index for Winnipeg,government
+66844,Draft Projections 2017 by Subregional Study Areas,government
+66902,Draft Projections 2017 by Priority Development Area,government
+67272,Open Budget Revenue Data,government
+67284,HR Pierce County Workforce by Gender,government
+67307,Tenant Meetings,government
+67749,FIN - ED Applicant Data - Type of Businesses,government
+67858,PPW PALS Workload Indicators,government
+67917,Peer Counties - Violent Crime Rate,government
+68153,Lahar Evacuation Routes,government
+68254,Drainage - Inlet Components,geography
+68290,Drainage - Open Channel Barriers,geography
+68987,Alabama,government
+69087,Top 5 AmeriSchools in Massachusetts,government
+69209,Education Award Alumni Count - Maine,government
+69228,Top 5 AmeriSchools in Oklahoma,government
+69700,USA SPENDING EDUCATION CH30 B124 POST-VIETNAM ERA VETERANS’ EDUCATIONAL ASSISTANCE FEB2019,government
+69793,Surplus Properties Before AB1486,government
+69906,Number of Unemployed Residents,cross_domain
+70047,Wallpaper Banner,cross_domain
+70454,Economic Development Compliance: Chapter 380 Individual Payments and Compliance Reports,government
+70710,EMS - Average Call Processing Time,government
+71031,ARR Household Hazardous Waste Monthly Materials Collection Weight Report,government
+71120,Historical Agenda Item Dataset (2004 - 2019),government
+71332,Strategic Measure_Annual Passenger Seats,government
+71443,EMS - CPI_06 - Seizure BGL Compliance Chart,government
+71597,Top 10 Dispatch Problems,government
+71868,Building Permits for US Census (High Valuation),government
+72874,Chart - Age Categories by Year of Inmates receiving Medication-Assisted Treatment Statewide CY 2017-Current Corrections,government
+74057,Payroll by Job Class,government
+74249,FY2015 Payroll: Building & Safety and Planning,government
+74253,2015 LADOT Traffic Officer Earnings,government
+74276,2015 LADOT Parking Enforcement Payroll,government
+74283,City Payroll Related to Elections,government
+74299,Animal Keepers,government
+74496,LGBTQ+ Resources,government
+75027,OCE Calendar,government
+75033,Ingresos Y Gastos Partido Políticos Plebiscito 2017,government
+75398,Revenue - Percent of payments received electronically,government
+75514,"Lost, found, adoptable pets",government
+75558,adoptable-pets,government
+75721,2011 Primary - Races,government
+76201,Legislative District Representatives,government
+76775,Alerts,government
+76785,DOB License Info,government
+76949,DCLA Programs Funding,government
+76986,2017 Green Taxi Trip Data,government
+76989,2018-2019 Quality Review School List,government
+77617,List of Automated Datasets,government
+77785,DOHMH HIV Service Directory,government
+78212,New York City Truck Routes,government
+78347,Office of The Comptroller: Fire Department Retirement System Holdings Data,government
+78489,2014-2015 Arts Survey Data,government
+78534,Traffic Bollards Tracking and Installations,government
+78716,Canine Waste Dispensers Map,government
+78769,2017- 2018   Class Size Report Borough Middle And High School,government
+79292,Shapefiles of BOA and Community Brownfield Planning Areas - OER Community Grant Projects,government
+79545,LAPD Calls for Service 2018,government
+79611,Registered City Lobbyists,government
+79636,Payments Made by Clients to Registered Lobbying Firms,government
+79716,Clients of Registered Lobbying Firms,government
+80045,2018 CFS First Half of Year,government
+80160,Arrest List for posession September 2014,government
+80239,District 8 Edited,government
+80278,Creative Artists in 90026,government
+81540,BPS Map,government
+81708,Fire Boxes,government
+83385,Communications and Public Relations Employees by Race/Ethnicity,government
+83579,Government Lots,government
+83580,Council Wards,government
+83742,BFY_2015,government
+83773,Quasi- Payment 2017 Prod,government
+84126,Test_Regions,government
+84131,SDM_SEPT_28v5,government
+84144,2018_test,government
+84182,Test_Regions,government
+84223,By Paid on Behalf Based on SJ BFY 2016,government
+84296,Pjmyea-4,government
+84329,IT- Datasets,government
+84335,Fin- Bond Rating,government
+88063,Citizen Committee Members Graph,government
+88070,Street Rehabilitation Program,government
+88687,Active Contracts,government
+88739,Pending Projects (applied but entitlement has not been approved),government
+90223,Traffic Volumes for 2019,government
+90796,Municipal Hotel Occupancy Tax (HOT) Data,government
+91012,CPI 3.5 Workers Responsible For Intake Or Investigation By Office Location County FY2010-FY2019,government
+91789,1977 200 HP evenrudge Modle #200749C ser# J0001226 odessa Tx,government
+95656,City Data Inventory,government
+95966,Ward 9 - COYS - Table View,government
+95984,Ward 6 - COYS - Table View,government
+96023,Ward 10 - COYS - Table View,government
+96359,Edmontonians' Perception Survey - Overall Quality Of Life,government
+96685,Light the Bridge,government
+96695,2017 - 2021 Council and Committee Meetings - Agenda Items and Attachments,government
+96840,Driver Feedback Sign Locations Map,government
+96858,Public Job Opportunities,government
+97015,"Public, published, non-derived assets",government
+97126,Capital Projects,government
+97510,Vegetation Areas - Naturalized: Map View,geography
+97551,River Valley Ice Surfaces - Edmonton Insight Community,government
+97867,Evolving Infill - Edmonton Insight Community (Q02.01),government
+97916,Evolving Infill - Edmonton Insight Community (Q07.01),government
+98518,High Cost Disbursements,government
+98524,Rural Health Care Commitments and Disbursements (FCC Form 462/466/466A),government
+98528,High Cost: Connect America Fund Broadband Map (CAF Map),government
+98742,Commercial District Customer Intercept Survey Responses - Historical,government
+100060,Managed Long-Term Care Performance Data: Beginning 2014,government
+100202,Environmental Radiation Surveillance Brookhaven National Laboratory Readings: Beginning 2009,life_sciences
+100327,Institutional Provider Network Data: 2017,government
+100931,Full WPDx dataset 20151016,government
+102384,Payroll Jobs: Mining & Logging,government
+102688,Capital Project Details,government
+103580,County of San Diego Housing Resources Directory,government
+103596,Diabetes,government
+103771,Building Permits 2011,government
+103908,2019 W-2.1 Rain Barrels,government
+103937,90day crime 0923 22x,government
+104340,Percent of Youth Ages 16-24 who are Out-of-Work and Out-of-School,government
+104355,Substance Abuse Emergency Department Visits,government
+104390,Percent of Householders who do not Own Their Homes,government
+104519,NNDSS - Table II. Giardiasis to Haemophilus influenza,government
+104522,NNDSS - Table II. Invasive Pneumococcal to Legionellosis,government
+104527,NNDSS - Table II. Lyme disease to Meningococcal,government
+104540,"NNDSS - Table II. Hepatitis (viral, acute)",government
+104557,NCHS - Potentially Excess Deaths from the Five Leading Causes of Death,government
+104558,"NNDSS - Table II. Mumps to Rabies, animal",government
+104567,NNDSS - Table II. Cryptosporidiosis to Dengue Hemorrhagic Fever,government
+104569,NNDSS - Table II. Varicella to West Nile virus disease,government
+104570,NNDSS - Table II. Babesiosis to Coccidioidomycosis,government
+104574,NNDSS - Table II. Salmonellosis to Shigellosis,government
+104582,NNDSS - Table II. Spotted Fever Rickettsiosis to Syphilis,government
+104583,NNDSS - Table II. Ehrlichiosis/Anaplasmosis,government
+104592,"Monthly provisional counts of deaths by age group, sex, and race/ethnicity for select causes of death",government
+104611,Monthly provisional counts of deaths by age group and HHS region for select causes of death,government
+105540,"Breeding Bird Atlas, First Edition, 1980-1985",life_sciences
+105566,OpenNY Reports,government
+105611,Lobbyist Reportable Business Relationships with State Officials and Employees: Beginning 2012,government
+105892,New York State Locality Hierarchy with Websites,government
+106343,Hudson River Valley Greenway Compact and Planning Communities,government
+106348,New York State Executive Budget Appropriations: 2016-17,government
+106588,Spring Farmers' Markets in New York State,government
+107873,Total Pop And Median Age,government
+110457,Vista Registro Especial de Prestadores de Servicios de Salud Pereira,government
+110554,Evaluaciones Agropecuarias Municipales EVA,government
+110636,UGPP - Tasa de Evasión Aportes al Sistema de la Protección Social,government
+110964,Registro de Activos de la Información,government
+111041,Saludatos - Estimación de los Indicadores para el seguimiento del Talento Humano en Salud THS,government
+111304,"Población beneficiada de cursos, capacitaciones y servicios vive digital en Castilla La Nueva",government
+111523,Prueba_Licitación Pública,government
+111592,Instrumento Esquema de Publicación Alcaldia Municipal de Circasia,government
+111633,Ejecución Presupuestal de Gastos Alcaldía de Leticia vigencia 2019,government
+111696,Trituradora,government
+111768,Esquema de publicación de la información INS,government
+111783,SECOP - ESE CENTRO DE SALUD SAN PEDRO,government
+112041,Beneficiarios Emprendimiento Colectivo,government
+112060,Esquema de Publicación De Información,government
+112196,PruebaCapacitacion,government
+112236,Registro Activos de Información - Capital Salud,government
+112310,PQRS DE LA ENTIDAD,government
+112372,Esquema de Publicación de la Información Municipio de Arauca,government
+112546,PROCESOS_SSPD_DESDE_2018,government
+112681,POBLACION POBRE NO ASEGURADA - PPNA  NORTE DE SANTANDER (CORTE A NOVIEMBRE 2020),government
+112703,Instrumentos de gestion de la informacion publica,government
+112748,REINSERTADOS,government
+112781,Esquema de publicaciones página web 2019,publications
+113007,Esquema de Publicación Web Pensiones de Antioquia 2020,government
+113241,Predios Urbanos de Vista Hermosa - Meta,government
+113397,CONSOLIDADO SEGUIMIENTO DERECHOS DE PETICIÓN 2020,government
+113442,Nivel del Mar,government
+113501,Alejandro Ejercicio Licitaciones,government
+113655,Rutas recolección residuos Envigado,government
+113931,ESQUEMA DE PUBLICACIÓN DE LA INFORMACIÓN MUNICIPIO DE MACEO,government
+113948,Normatividad Vigente del Municipio de Acacías,government
+114028,Esquema de publicación de información CAR-CVS,government
+114074,21 Mayo,government
+114099,REGISTRO DE PUBLICACIONES ALCALDIA DE MACEO ANTIOQUIA,government
+114340,VISTA SECOP II- PROCESOS DE CONTRATACION PEREIRA,government
+114510,PruebaFiltro05282020,government
+114512,Esquema de publicación,publications
+114575,VISTA DE LAS INSTITUCIONES EDUCATIVAS DEL DEPARTAMENTO DEL CAQUETÁ,government
+114640,Publicar conjunto de datos,government
+114670,Registro de Activos de Información del Municipio de San Agustín Huila,government
+114772,BASE DE DATOS TRÁMITES MUNICIPIO DE YARUMAL,government
+114832,Vista Instituciones educativas Monterrey - Casanare,government
+114861,Trámites y Servicios - Alcaldía de Vista Hermosa Meta,government
+115069,Registro de Activos de la Información,government
+115166,COVID_PANDEMIA_EMERGENCIA,government
+115459,Salud - Tasa de Mortalidad por Desnutrición en menores de 5 años en el Departamento de Bolívar  de  2010 a 2018.,government
+115491,ESQUEMA DE PUBLICACIÓN ALCALDIA SAN FRANCISCO,publications
+115720,Uso TVEC ANDJE 2019,government
+115982,Objeto contiene PAE- SECOP II Procesos de Contratacion,government
+116003,Solicitudes de conciliación,government
+116337,STW Thesaurus for Economics,publications
+116339,UK Legislation,government
+116353,German environmental thesaurus UMTHES,government
+116364,sandrart.net,cross_domain
+116378,LODAC BDLS,life_sciences
+116415,Imagesnippets Image Descriptions,cross_domain
+116444,English Heritage Periods List,linguistics
+116449,Telegraphis Linked Data,geography
+116468,Product Types Ontology,cross_domain
+116476,Unified Foundational Ontology,cross_domain
+116482,taxonconcept-occurences,life_sciences
+116492,Lexvo,linguistics
+116520,Sudoc bibliographic data,publications
+116527,GeoSpecies Knowledge Base,life_sciences
+116537,AEMET metereological dataset,cross_domain
+116580,National Library of Russia BibCore Dataset,publications
+116609,IEEE VIS Source Data,publications
+116617,OpenCorporates - The Open Database Of The Corporate World,government
+116619,Glottolog,linguistics
+116631,Global WordNet Association Interlingual Index,linguistics
+116646,twc-opendap,publications
+116655,Finnish municipalities and regional classifications,government
+116656,Persée in RDF,publications
+116671,Cultural Heritage Thesaurus,government
+116676,Meriterm Heart Failure Multilingual Terminology,life_sciences
+116708,ichoose,government
+116715,Deutsche Biographie,publications
+116727,Library of Congress Subject Headings,publications
+116738,BBC Music,media
+116778,Deutsche Nationalbibliografie (DNB),publications
+116794,Muninn World War I,cross_domain
+116795,DBpedia in Spanish,cross_domain
+116839,EEA Reporting Obligations Database,government
+116867,GEneral Multilingual Environmental Thesaurus,government
+116878,EPO patents,government
+116929,apache,cross_domain
+116934,Web NDL Authorities - National Diet Library of Japan,government
+116939,EIONET RDF Data,government
+116985,WordNet 2.0 (W3C),linguistics
+117012,Project Gutenberg,publications
+117046,CLLD-SAILS,linguistics
+117066,taxonconcept-assets,life_sciences
+117093,DBpedia in French,cross_domain
+117096,Social Semantic Web Thesaurus,social_networking
+117100,CLLD-GLOTTOLOG,linguistics
+117108,VIVO Cornell,publications
+117121,Japanese Textbook LOD,publications
+117146,红色经典歌曲关联数据集,cross_domain
+117161,Lexvo.org,linguistics
+117182,PeriodO Period Gazetteer,publications
+117207,Open Data Euskadi,government
+117210,HealthData.gov Platform (HDP) on the Semantic Web,life_sciences
+117212,GeoNames Semantic Web,geography
+117241,Open Bantu isiXhosa Lexicon,linguistics
+117245,Linked Open Computer Vision,cross_domain
+117253,Pleiades,geography
+117257,"""Rainis and Aspazija"" Linked Digital Collection",cross_domain
+117261,CLLD-APICS,linguistics
+117281,CLLD-WOLD,linguistics
+117285,theses.fr,publications
+117307,OLiA Discourse,linguistics
+117310,TaxonConcept Knowledge Base,life_sciences
+117312,DBpedia,social_networking
+117359,provenanceweb,cross_domain
+117364,OLiA,linguistics
+117385,Geological Timescale,geography
+117453,DBpedia abstract corpus,linguistics
+117511,Talis Aspire - Manchester Metropolitan University,publications
+117516,CLLD-EWAVE,linguistics
+117525,DBpedia in Japanese,cross_domain
+117557,The Getty Thesaurus of Geographic Names,geography
+117591,IdRef: Sudoc authority data,publications
+117614,DBpedia in Greek,cross_domain
+117656,data.bnf.fr - Bibliothèque nationale de France,publications
+117693,UniProt,life_sciences
+117722,Chinese Red Song Linked Data Dataset,media
+117733,National Radioactivity Stat as Linked Data,government
+117740,RISM Authority data,publications
+117750,Taxons ,life_sciences
+117774,Instance Hub (all),cross_domain
+117826,Puntos Limpios Fijos,government
+117828,Deportes. Instalaciones Deportivas Básicas Municipales,government
+117830,Puntos de información turística,government
+117831,Centros Culturales Municipales (incluyen Socioculturales y Juveniles),government
+117832,Actividades Culturales y de Ocio Municipal en los próximos 100 días,government
+117834,Centros Municipales de Mayores,government
+117835,Mercados Municipales,government
+117836,Centros de Día,government
+117837,Oficinas de Línea Madrid,government
+117842,Oficinas de registro,government
+117843,Escuelas Infantiles Municipales,government
+117845,Mercadillos en la vía pública,government
+117846,Oficina Municipal de Información al Consumidor,government
+117847,Centros municipales de enseñanzas artísticas,government
+117848,Juntas Municipales de Distrito,government
+117849,Unidades Integrales de Distrito de Policía Municipal,government
+117850,Puntos de atención a mujeres,government
+117851,Actividades gratuitas en Bibliotecas Municipales en los próximos 60 días,government
+117853,Edificios de carácter monumental,publications
+117854,Centros de Atención para Menores y Familia,government
+117855,Centros para personas sin hogar,government
+117857,Centros de Servicios Sociales Municipales,government
+117859,Bomberos. Parques de bomberos,government
+117862,Oficinas de la Agencia Municipal de Empleo,government
+117864,Sedes. Centros de Atención Social,government
+117865,Salas de estudio y lectura,government
+117870,Depósitos de la grúa  del Ayuntamiento de Madrid,government
+117871,Monumentos de la ciudad de Madrid,publications
+118032,Open Data Thesaurus,cross_domain
+118033,Digital Europa Thesaurus,cross_domain
+118103,Research fields classification,cross_domain
+118104,Fields of Research and Development classification (FORD) - Frascati manual,cross_domain
+118105,"Job classification CZ-ISCO, level 5 - category",government
+118107,Salary tariffs codelist,government
+118108,Means of submitting and application for a job at FMP CUNI,government
+118176,Campings,government
+118177,Aparcamientos públicos municipales,government
+118178,Aparcamientos municipales para residentes (PAR),government
+118179,"Salas de espectáculos artísticos: teatros, cines, filmotecas, auditorios y salas de conciertos",government
+118181,Aparcamientos públicos municipales disuasorios,government
+118208,Situación geográfica de los entes locales de Cataluña,government
+118211,Especialidades formativas y unidades formativas del Servicio Público de Empleo,government
+118309,Acuerdos del Gobierno,government
+118361,Catálogo de datos estadísticos de Organismos Autónomos y Entes Públicos publicados en el portal de Open Data Euskadi,government
+118362,Catálogo de datos estadísticos del Gobierno Vasco publicados en el portal de Open Data Euskadi,government
+118385,Catálogo de datos de la Diputación Foral de Gipuzkoa publicados en el portal de Open Data Euskadi,government
+118404,BOJA - Disposiciones del año 1979,publications
+118426,Catálogo de datos del Ayuntamiento de Donostia-San Sebastián publicados en el portal de Open Data Euskadi.,cross_domain
+118503,Sistema de información geográfica de parcelas agrícolas (SIGPAC) de la comarca de las Garrigues 2019,government
+118646,Resoluciones del Tribunal Catalán de Contratos del Sector Público (TCCSP),government
+118810,Customer service Named Authority List,government
+118811,Criterion Named Authority List,publications
+118812,Legal basis Named Authority List,government
+118813,Asset classification Named Authority List,government
+118814,Label type Named Authority List,government
+118815,Multilingual Named Authority List,linguistics
+118816,Legal proceeding Named Authority List,government
+118818,Direct award justification Named Authority List,government
+118819,Notation type Named Authority List,government
+118820,Event Named Authority List,government
+118821,Website identifier Named Authority List,government
+118822,Subdivision content Named Authority List,government
+118823,Economic operator role Named Authority List,government
+118895,Oficinas de turismo en Madrid,government
+118896,Cementerios de Madrid,government
+118900,Hospitales,government
+118901,Spas,government
+118902,Oficinas de Congresos,government
+118903,Organizadores Profesionales de Congresos,government
+118904,Hoteles Apartamentos,government
+118905,Ferris,government
+118908,Estaciones Náuticas,government
+118933,Parques y Espacios Temáticos,government
+118935,Estaciones de Autobuses,government
+118937,Coches de Alquiler,government
+118938,Consultorios Médicos,government
+118939,Casinos,government
+118946,Plazas de Toros,government
+118965,Plazas de parking para personas con movilidad reducida,geography
+119050,Access right Named Authority List,government
+119058,Dataset type Named Authority List,government
+119068,Number type Named Authority List,government
+119069,Actualidad del Ayuntamiento de Cartagena,government
+119070,Noticias del Archivo Municipal,government
+119072,Acuerdos Municipales del Ayuntamiento de Cartagena,government
+119115,Registro de Estudios de Opinión (Centre d’Estudis d’Opinió),government
+119117,Campos de Golf,government
+119119,Playas,government
+119120,Coches de Alquiler,government
+119121,Campings,government
+119123,Centros de Salud,government
+119133,INSPIRE media-types register,government
+119137,Oficinas de Turismo,government
+119139,Correction status Named Authority List,government
+119151,Comercios,government
+119160,observationParameter_voc_1,cross_domain
+119227,Strategic priority Named Authority List,government
+119235,TI ambiente aria O3 OASI,government
+119493,Estaciones de Tren,government
+119539,Residencias de ancianos y apartamentos tutelados existentes en la ciudad de Madrid (datos georreferenciados),government
+119546,Procedure phase Named Authority List,government
+119547,Measurement unit,cross_domain
+119557,Writing system Named Authority List,cross_domain
+119575,Aeropuertos,government
+119576,Balnearios,government
+119601,Consultorios Médicos,government
+119614,Case report Named Authority List,government
+119627,Centros de Salud,government
+119686,Position grade Named Authority List,government
+119846,Farmacias,government
+119847,Mercadillos,government
+119848,TI ambiente aria CO OASI,government
+120013,EU budget amount status Named Authority List,government
+120023,Scoring Named Authority List,government
+120057,Treaty classification Named Authority List,government
+120065,Centros Culturales,government
+120068,Farmacias,government
+120071,Representación sindical,government
+120075,Paradas de bus,geography
+120083,Grammatical consciousness Named Authority List,linguistics
+120098,GovData Metadatenkatalog,government
+120167,Form type Named Authority List,cross_domain
+120168,File type Named Authority List,cross_domain
+120185,TI ambiente aria O3 media giorno OASI,government
+120360,TI ambiente aria NO2 media giorno OASI,government
+120498,Subdivision Named Authority List,publications
+120530,Organizadores Profesionales de Congresos,government
+120621,Contract detail Named Authority List,government
+120688,Veicoli circolanti nella Regione  FVG per classe anno 2014,government
+120700,Campeggi e Villaggi Turistici,government
+120920,Legal act domain Named Authority List,government
+120921,Continent Named Authority List,geography
+120931,accessibility Named Authority List,government
+120943,Listado de Instalaciones Deportivas,government
+120974,Frequency Named Authority List,linguistics
+120978,Data service type Named Authority List,government
+120983,Oficinas de Congresos,government
+120989,BOJA - Disposiciones del año 1997,publications
+121008,Formation of the Court Named Authority List,government
+121069,Language Named Authority List,linguistics
+121125,TI ambiente aria NO2 OASI,government
+121334,Biblioteche di Roma. Elenco completo dei record bibliografici presenti nel Catalogo delle Biblioteche di Roma nel 2021,publications
+121377,Organogram of Staff Roles & Salaries,government
+121382,Procedure nature Named Authority List,government
+121383,Grammatical number Named Authority List,linguistics
+121423,Rutas Turísticas,government
+121446,Product status Named Authority List,cross_domain
+121454,Mercadillos,government
+121504,Luoghi e punti di interesse del Comune di Tavagnacco,government
+121534,Place Named Authority List,geography
+121535,Currency Named Authority List,cross_domain
+121536,Organization type Named Authority List,government
+121537,EU programme Named Authority List,government
+121573,TI ambiente aria O3 OASI,government
+121821,Modification type Named Authority List,government
+121879,Semantic technology Named Authority List,cross_domain
+121881,Plazas de Abastos,government
+121882,Casinos,government
+121893,Documentation type Named Authority List,cross_domain
+121903,Oficinas de Turismo,government
+121913,INSPIRE metadata code list register,government
+121984,Irregularity type Named Authority List,government
+121985,Document identifier format Named Authority List,publications
+122210,TI ambiente aria CO media giorno OASI,government
+122304,Economic operator size Named Authority List,government
+122349,Administrative territorial unit type Named Authority List,government
+122359,Noticias de la Oficina de Congresos,government
+122376,Parques y Espacios Temáticos,government
+122379,Complejos Turísticos,government
+122381,Guías de Turismo,government
+122382,Ferris,government
+122402,Product form Named Authority List,publications
+122404,Centros de la Escuela Oficial de Idiomas en Madrid,government
+122409,INSPIRE application schema register,cross_domain
+122477,Transport service Named Authority List,government
+122478,Corporate body classification Named Authority List,government
+122479,Licence Named Authority List,government
+122489,Passaggi proprietà 2° semestre 2017 nei Comuni della Regione FVG al netto delle minivolture,government
+122490,Strutture ricettive a carattere Sociale,government
+122821,Grammatical gender Named Authority List,linguistics
+122831,Membership classification Named Authority List,government
+122839,Actualidad de las Bibliotecas Municipales,government
+122863,Subdivision position Named Authority List,government
+122876,Time period Named Authority List,cross_domain
+122880,Estaciones de Tren,government
+122884,Estaciones Náuticas,government
+122886,Hoteles Apartamento,government
+122887,Aeropuertos,government
+122889,NUTS - Nomenclature of territorial units for statistics classification,government
+122896,EU budget status Named Authority List,government
+122901,Les secteurs de Grenoble en RDF,government
+122902,Complejos Turísticos,government
+122904,Role nature Named Authority List,government
+122913,Sedes. Administración de Justicia,government
+122914,Sedes. Oficinas de elaboración de  DNI y Pasaporte,government
+123226,Company identifiers (URIs),government
+123281,Position status Named Authority List,government
+123282,Distribution type Named Authority List,government
+123327,DCAT,cross_domain
+123328,Balnearios,government
+123331,Campos de Golf,government
+123332,Alfareros,government
+123415,Position type Named Authority List,government
+123416,Interinstitutional procedure Named Authority List,government
+123737,Licence domain Named Authority List,government
+123738,File status Named Authority List,government
+123750,Organisation subrole Named Authority List,government
+123758,Registro de Actividades de Tratamiento,government
+123762,Agenda de la Oficina de Congresos,government
+123796,Instalaciones de seguridad y emergencias,geography
+123807,Address type Named Authority List,government
+123819,Dataset status Named Authority List,government
+123823,Sedes. Oficinas de la Agencia Tributaria Estatal,government
+123827,Vados,geography
+123896,Site Named Authority List,government
+123897,Resource type Named Authority List,government
+124165,Transaction Data,government
+124170,Parkings públicos,government
+124264,Centros Culturales,government
+124267,Concept status Named Authority List,government
+124270,Oficinas de Turismo,government
+124272,Alquiler de Bicicletas,government
+124285,Capital classification Named Authority List,government
+124290,Sedes. Oficinas de Correos,government
+124304,IT musei,government
+124377,Corporate body Named Authority List,government
+124378,Procurement procedure type Named Authority List,government
+124379,Target audience Named Authority List,government
+124691,Public event type Named Authority List,government
+124697,Buyer legal type Named Authority List,government
+124698,Applicability Named Authority List,government
+124706,Data theme Named Authority List,cross_domain
+124713,"Programas Educativos, Concejalía de Educación",government
+124743,Punto de carga de vehículo eléctrico,geography
+124746,Paneles electorales (Elecc. Generales junio 2016),government
+124758,Puertos Deportivos,government
+124760,Hospitales,government
+124773,Honorific Named Authority List,linguistics
+124786,Sedes. Administración Central,government
+124787,Relación de ítems de transparencia,government
+124789,Case status Named Authority List,government
+124808,TI ambiente aria CO OASI,government
+124855,Role qualifier Named Authority List,government
+124856,Requirement stage Named Authority List,government
+125023,Alberghi Diffusi,government
+125085,Operaciones seleccionadas en el POCAT FSE 2014-2020,government
+125134,Contract nature Named Authority List,government
+125139,Subject matter Named Authority List,publications
+125144,Change corrig justification Named Authority List,government
+125150,Normativa Municipal,government
+125172,Papeleras,geography
+125173,Miradores,geography
+125182,Secciones,government
+125185,"Titulares de la Presidencia, la Vicepresidencia y las consejerías de la Generalitat de Catalunya",government
+125187,Control de Flota de Autobuses,government
+125194,Thésaurus de la désignation des objets mobiliers,government
+125207,Bibliotecas y bibliobuses en la ciudad de Madrid,government
+125473,Stazioni Rilevamento della rete idrometereologica della Protezione Civile,government
+125596,Ressources pédagogiques du portail histoire des arts,publications
+125601,Treaty Named Authority List,government
+125656,Estaciones de Autobús,government
+125661,Callejero,geography
+125662,Legal proceeding result Named Authority List,government
+125999,Organogram of Staff Roles & Salaries,government
+126036,Court type Named Authority List,government
+126045,Puertos Deportivos,government
+126046,EU budget stage Named Authority List,government
+126060,Script Named Authority List,linguistics
+126082,Seguridad ciudadana,government
+126088,Grammatical alternation Named Authority List,linguistics
+126090,Plazas de Toros,government
+126091,Servicios Municipales,government
+126092,Spas,government
+126105,Líneas Bus,government
+126115,Guías de Turismo,government
+126191,Country Named Authority List,geography
+126192,Notice type Named Authority List,government
+126193,Role Named Authority List,government
+126194,Use context Named Authority List,government
+126195,Human sex Named Authority List,linguistics
+126482,Playas,government
